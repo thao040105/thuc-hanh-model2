@@ -1,0 +1,150 @@
+:root {
+  --primary-green: #1b4332; /* Xanh lá đậm */
+  --accent-green: #2d6a4f;  /* Xanh lá chủ đạo */
+  --light-green: #f0f7f4;   /* Xanh cực nhạt cho nền */
+  --white: #ffffff;
+}
+
+body {
+  background-color: #f4f7f6;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Căn giữa ứng dụng */
+.main-wrapper {
+  display: flex;
+  justify-content: center;
+  padding: 50px 20px;
+}
+
+.product-container {
+  width: 100%;
+  max-width: 1100px;
+  background: var(--white);
+  border-radius: 16px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+
+/* Header Section: Căn giữa tiêu đề và nút */
+.header-section {
+  background-color: var(--primary-green);
+  padding: 20px 40px;
+  color: var(--white);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header-section h2 {
+  margin: 0;
+  font-size: 1.4rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* Nút Thêm mới */
+.btn-add-gift {
+  background-color: var(--white) !important;
+  color: var(--primary-green) !important;
+  font-weight: 700;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn-add-gift:hover {
+  background-color: #e9ecef !important;
+  transform: translateY(-2px);
+}
+
+/* Bảng danh sách */
+.gift-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.gift-table thead th {
+  background-color: #fafafa;
+  color: #555;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  padding: 20px 25px;
+  border-bottom: 2px solid #eee;
+  text-align: left;
+}
+
+.gift-table tbody td {
+  padding: 20px 25px;
+  border-bottom: 1px solid #f0f0f0;
+  vertical-align: middle;
+}
+
+.product-name-link {
+  color: var(--accent-green);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.product-name-link:hover {
+  text-decoration: underline;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.btn-action {
+  padding: 6px 15px;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  border: 1px solid transparent;
+  text-decoration: none;
+}
+
+.btn-edit {
+  background-color: #eefdf3;
+  color: #2d6a4f;
+  border-color: #c7e9d9;
+}
+
+.btn-delete {
+  background-color: #fff1f0;
+  color: #cf1322;
+  border-color: #ffa39e;
+}
+
+.btn-delete:hover {
+  background-color: #ff4d4f;
+  color: white;
+}
+
+/* Tùy chỉnh Form */
+.custom-input {
+  width: 100%;
+  border: 2px solid #eee;
+  border-radius: 8px;
+  padding: 12px 15px;
+  box-sizing: border-box;
+  transition: 0.3s;
+}
+
+.custom-input:focus {
+  border-color: var(--accent-green);
+  outline: none;
+}
+
+.form-label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: var(--primary-green);
+}
